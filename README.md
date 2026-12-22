@@ -1,6 +1,6 @@
 # wamed
 
-wamed handles nan inf for TOML files with no configuration and no third-party packages.
+With a default limit of 3788 findings, wamed is a command-line program that checks its input and prints one line per problem.
 
 wamed - nan inf for TOML files, in Python
 
